@@ -1,0 +1,12 @@
+thesis-env/
+venv/
+__pycache__/
+*.mp4
+*.avi
+*.mkv
+*.pt
+*.onnx
+*.engine
+videos/
+datasets/
+runs/
